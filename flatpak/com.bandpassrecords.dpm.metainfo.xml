@@ -34,7 +34,7 @@
   <screenshots>
     <screenshot type="default">
       <caption>Dashboard overview with projects across multiple DAWs</caption>
-      <image>https://raw.githubusercontent.com/bandpassrecords/daw-project-manager/v3.0.1/resources/screenshots/dashboard/dashboard-overview.png</image>
+      <image>https://raw.githubusercontent.com/bandpassrecords/daw-project-manager/v3.5.0/resources/screenshots/dashboard/dashboard-overview.png</image>
     </screenshot>
   </screenshots>
 
@@ -58,6 +58,26 @@
       this one for each shipped version instead of overwriting it, so the
       changelog accumulates.
     -->
+    <release version="3.5.0" date="2026-12-02">
+      <description>
+        <ul>
+          <li>A new Inspector tab (desktop) shows what is inside a project without opening the DAW: tracks, plug-ins, sends, routing and the signal flow, for Cubase, Ableton Live, REAPER, FL Studio and Studio One.</li>
+          <li>Compare two projects, or a song's version with the one before it, and save a report of a project as Markdown or CSV.</li>
+          <li>Cubase: Relink writes a copy of a project with its missing audio found again, and Safe Copy writes one that doesn't load the plug-ins you pick. The original file is never touched.</li>
+          <li>See which plug-ins your songs really use across the library, and show the projects that use one.</li>
+          <li>An optional check before opening a project warns about missing audio and a sample rate other than your studio's (Settings &gt; DAW Locations).</li>
+          <li>Sample rate and bit depth show on the project page and as a table column.</li>
+          <li>Experimental: save the plug-in presets your Cubase projects use as .fxp/.fxb files (Settings &gt; Experimental).</li>
+          <li>Playing a song no longer slows the rest of the app down.</li>
+          <li>Connecting Google Drive for the first time no longer starts syncing by itself: you choose whether to keep it in sync.</li>
+          <li>A sync or backup import no longer adds a second row for a project file that is already in the library.</li>
+          <li>A shared preview song goes out under the song's name.</li>
+          <li>A project with only the plugin's capture plays it from its play button; Left/Right seek the playing song from the projects table, and O asks before opening the DAW.</li>
+          <li>macOS: the menu bar icon opens on a left click and can be hidden, and the window fits smaller screens.</li>
+        </ul>
+      </description>
+      <url>https://github.com/bandpassrecords/daw-project-manager/releases/tag/v3.5.0</url>
+    </release>
     <release version="3.0.1" date="2026-10-30">
       <description>
         <ul>
